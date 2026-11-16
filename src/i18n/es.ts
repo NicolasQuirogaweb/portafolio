@@ -97,7 +97,7 @@ export const es: PortfolioData = {
         "niv0prod es una plataforma de producción musical full-stack donde los productores pueden navegar, reproducir y descargar beats, paquetes de samples, loops y mezclas de producción. Construido con React 18 en el frontend y Node.js/Express + MongoDB en el backend, incluye autenticación con Google OAuth, panel de administración con roles y CRUD completo, carga de archivos por arrastrar y soltar a Backblaze B2, y una interfaz responsiva estilo Spotify con reproducción secuencial de audio. Desplegado en Vercel (frontend) y Render (backend).",
       tags: ["Javascript", "React", "MongoDB", "Mongoose"],
       category: "Full Stack",
-      images: ["/images/portfolio-niv0prod.png", "/images/projects/niv0prod-2.webp", "/images/projects/niv0prod-3.webp"],
+      images: ["/images/projects/niv0prod-1.webp", "/images/projects/niv0prod-2.webp", "/images/projects/niv0prod-3.webp"],
       github: "https://github.com/NicolasQuirogaweb/niv0web-frontend",
       live: "https://niv0web.vercel.app/",
       featured: false,
