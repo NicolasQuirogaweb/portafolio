@@ -4,7 +4,7 @@ export const es: PortfolioData = {
   name: "Nicolás Quiroga",
   headline: "Hola, soy Nicolás",
   role: "Full Stack Developer",
-  bio: "En 2026, con las herramientas que existen, escribir código es lo fácil. Elegir la arquitectura correcta, saber cuándo usar cada herramienta y asegurarte de que todo no se desarme a escala — ahí es donde paso más tiempo.",
+  bio: "Desarrollo full stack de forma agéntica: trabajo con Claude Code y opencode a partir de specs y planes, con skills, MCPs y subagentes configurados por proyecto, tests en CI y revisión humana de cada cambio. En 2026, con las herramientas que existen, escribir código es lo fácil. Elegir la arquitectura correcta, saber cuándo usar cada herramienta y asegurarte de que todo no se desarme a escala — ahí es donde paso más tiempo.",
   status: {
     text: "Disponible",
     type: "available",
@@ -44,6 +44,15 @@ export const es: PortfolioData = {
       ],
     },
     {
+      category: "Desarrollo agéntico",
+      items: [
+        { name: "Claude Code", icon: "ai" },
+        { name: "opencode", icon: "ai" },
+        { name: "Skills y MCPs", icon: "ai" },
+        { name: "Subagentes", icon: "ai" },
+      ],
+    },
+    {
       category: "Herramientas",
       items: [
         { name: "Figma", icon: "figma" },
@@ -57,7 +66,7 @@ export const es: PortfolioData = {
     {
       title: "Zenit DC",
       description:
-        "Sistema de gestión para una empresa constructora argentina (proyecto pago). Reemplaza Excel, WhatsApp y papel: clientes, obras, presupuestos, cobros, gastos, pagos a personal propio y tercerizado y galería de fotos por obra, todo desde el celular como PWA instalable. Seguridad con Row Level Security en todas las tablas, validación con Zod en cada endpoint y fotos privadas con URLs firmadas. MVP entregado y en pruebas del cliente.",
+        "Sistema de gestión para una empresa constructora argentina (proyecto pago). Reemplaza Excel, WhatsApp y papel: clientes, obras, presupuestos, cobros, gastos, pagos a personal propio y tercerizado y galería de fotos por obra, todo desde el celular como PWA instalable. Seguridad con Row Level Security en todas las tablas, validación con Zod en cada endpoint y fotos privadas con URLs firmadas. MVP entregado al cliente, que cargó obras reales durante sus pruebas.",
       tags: ["Next.js", "Supabase", "TypeScript", "PostgreSQL", "Tailwind", "PWA"],
       category: "Full Stack",
       images: ["/images/projects/zenitdc-1.webp", "/images/projects/zenitdc-2.webp", "/images/projects/zenitdc-3.webp"],
@@ -86,15 +95,15 @@ export const es: PortfolioData = {
       category: "Frontend",
       images: ["/images/projects/riderlab-1.webp", "/images/projects/riderlab-2.webp", "/images/projects/riderlab-3.webp"],
       github: null,
-      live: null,
+      live: "https://app-test-dev.riderlab.com.ar/",
       privateRepo: true,
-      status: "MVP en desarrollo",
+      status: "MVP en pruebas",
       featured: true,
     },
     {
       title: "Niv0prod",
       description:
-        "niv0prod es una plataforma de producción musical full-stack donde los productores pueden navegar, reproducir y descargar beats, paquetes de samples, loops y mezclas de producción. Construido con React 18 en el frontend y Node.js/Express + MongoDB en el backend, incluye autenticación con Google OAuth, panel de administración con roles y CRUD completo, carga de archivos por arrastrar y soltar a Backblaze B2, y una interfaz responsiva estilo Spotify con reproducción secuencial de audio. Desplegado en Vercel (frontend) y Render (backend).",
+        "niv0prod es una plataforma de producción musical full-stack donde los productores pueden navegar, reproducir y descargar beats, paquetes de samples, loops y mezclas de producción. Construido con React 18 en el frontend y Node.js/Express + MongoDB en el backend, incluye autenticación con Google OAuth, panel de administración con roles y CRUD completo, carga de archivos por arrastrar y soltar a Backblaze B2, y una interfaz responsiva estilo Spotify con reproducción secuencial de audio. Desplegado en Vercel (frontend) y Render (backend). Hoy lo mantengo con un setup agéntico: CLAUDE.md, skills y MCPs para trabajar con Claude Code y opencode.",
       tags: ["Javascript", "React", "MongoDB", "Mongoose"],
       category: "Full Stack",
       images: ["/images/projects/niv0prod-1.webp", "/images/projects/niv0prod-2.webp", "/images/projects/niv0prod-3.webp"],
@@ -131,7 +140,7 @@ export const es: PortfolioData = {
       role: "Full Stack Developer · Freelance",
       date: "Jul 2026 — Presente",
       bullets: [
-        "Desarrollador único de una PWA de gestión mobile-first que reemplaza Excel, WhatsApp y papel; MVP entregado y en pruebas del cliente con obras reales cargadas",
+        "Desarrollador único de una PWA de gestión mobile-first que reemplaza Excel, WhatsApp y papel; MVP entregado al cliente, que cargó obras reales durante sus pruebas",
         "Módulos de clientes, obras, presupuestos por rubro, cobros por etapa, gastos de materiales y generales, pagos a personal propio y tercerizado, y galería de fotos por obra",
         "Next.js 16 (App Router), React 19, TypeScript estricto, Supabase (PostgreSQL, Auth, Storage), Tailwind v4 y React Hook Form + Zod, desplegado en Vercel",
         "Seguridad: Row Level Security en todas las tablas, validación con Zod del lado del servidor en cada endpoint, fotos privadas con URLs firmadas y headers CSP/HSTS",
@@ -201,6 +210,7 @@ export const es: PortfolioData = {
         "Reproductor de audio con reproducción secuencial automática, soporte mp3/wav y resaltado de la pista activa",
         "API REST con Express y modelos MongoDB/Mongoose con índices y validaciones; carga de archivos a Backblaze B2 con reintento automático y carga por lotes",
         "Seguridad con rate limiting, headers Helmet y CORS con lista blanca; contenedor Docker desplegado en Render, frontend en Vercel",
+        "Setup agéntico del repo: CLAUDE.md, skills y MCPs para desarrollar con Claude Code y opencode",
       ],
     },
   ],

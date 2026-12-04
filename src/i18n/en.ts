@@ -4,7 +4,7 @@ export const en: PortfolioData = {
   name: "Nicolas Quiroga",
   headline: "Hi, I'm Nicolas",
   role: "Full Stack Developer",
-  bio: "In 2026, with the tools that exist, writing code is the easy part. Picking the right architecture, knowing when to reach for which tool, making sure the whole thing doesn't fall apart at scale — that's where I spend most of my time.",
+  bio: "I build full stack products with an agentic workflow: Claude Code and opencode working from specs and plans, with project-level skills, MCPs and subagents, tests in CI and a human review of every change. In 2026, with the tools that exist, writing code is the easy part. Picking the right architecture, knowing when to reach for which tool, making sure the whole thing doesn't fall apart at scale — that's where I spend most of my time.",
   status: {
     text: "Open to work",
     type: "available",
@@ -44,6 +44,15 @@ export const en: PortfolioData = {
       ],
     },
     {
+      category: "Agentic development",
+      items: [
+        { name: "Claude Code", icon: "ai" },
+        { name: "opencode", icon: "ai" },
+        { name: "Skills & MCPs", icon: "ai" },
+        { name: "Subagents", icon: "ai" },
+      ],
+    },
+    {
       category: "Tools",
       items: [
         { name: "Figma", icon: "figma" },
@@ -57,14 +66,14 @@ export const en: PortfolioData = {
     {
       title: "Zenit DC",
       description:
-        "Management system for an Argentine construction company (paid client project). Replaces Excel, WhatsApp and paper: clients, construction projects, budgets, client payments, expenses, staff and subcontractor payments and per-project photo galleries, all from the phone as an installable PWA. Secured with Row Level Security on every table, Zod validation on every endpoint and private photos with signed URLs. MVP delivered and in client testing.",
+        "Management system for an Argentine construction company (paid client project). Replaces Excel, WhatsApp and paper: clients, construction projects, budgets, client payments, expenses, staff and subcontractor payments and per-project photo galleries, all from the phone as an installable PWA. Secured with Row Level Security on every table, Zod validation on every endpoint and private photos with signed URLs. MVP delivered to the client, who loaded real projects while testing it.",
       tags: ["Next.js", "Supabase", "TypeScript", "PostgreSQL", "Tailwind", "PWA"],
       category: "Full Stack",
       images: ["/images/projects/zenitdc-1.webp", "/images/projects/zenitdc-2.webp", "/images/projects/zenitdc-3.webp"],
       github: null,
       live: null,
       privateRepo: true,
-      status: "MVP in client testing",
+      status: "MVP delivered",
       featured: true,
     },
     {
@@ -86,15 +95,15 @@ export const en: PortfolioData = {
       category: "Frontend",
       images: ["/images/projects/riderlab-1.webp", "/images/projects/riderlab-2.webp", "/images/projects/riderlab-3.webp"],
       github: null,
-      live: null,
+      live: "https://app-test-dev.riderlab.com.ar/",
       privateRepo: true,
-      status: "MVP in development",
+      status: "MVP in testing",
       featured: true,
     },
     {
       title: "Niv0prod",
       description:
-        "niv0prod is a full-stack music production platform where producers can browse, stream, and download beats, sample packs, loops, and production mixes. Built with React 18 on the frontend and Node.js/Express + MongoDB on the backend, it features Google OAuth authentication, role-based admin panel with full CRUD, drag-and-drop file uploads to Backblaze B2 cloud storage, and a responsive Spotify-style UI with sequential audio playback across catalogs. Deployed on Vercel (frontend) and Render (backend).",
+        "niv0prod is a full-stack music production platform where producers can browse, stream, and download beats, sample packs, loops, and production mixes. Built with React 18 on the frontend and Node.js/Express + MongoDB on the backend, it features Google OAuth authentication, role-based admin panel with full CRUD, drag-and-drop file uploads to Backblaze B2 cloud storage, and a responsive Spotify-style UI with sequential audio playback across catalogs. Deployed on Vercel (frontend) and Render (backend). I now maintain it with an agentic setup: CLAUDE.md, skills and MCPs for Claude Code and opencode.",
       tags: ["Javascript", "React", "MongoDB", "Mongoose"],
       category: "Full Stack",
       images: ["/images/projects/niv0prod-1.webp", "/images/projects/niv0prod-2.webp", "/images/projects/niv0prod-3.webp"],
@@ -120,7 +129,7 @@ export const en: PortfolioData = {
       role: "Full Stack Developer · Freelance",
       date: "Jul 2026 — Present",
       bullets: [
-        "Sole developer of a mobile-first management PWA that replaces Excel, WhatsApp and paper; MVP delivered and in client testing with real projects loaded",
+        "Sole developer of a mobile-first management PWA that replaces Excel, WhatsApp and paper; MVP delivered to the client, who loaded real projects while testing it",
         "Modules for clients, construction projects, budgets by line item, client payments by stage, material and overhead expenses, staff and subcontractor payments, and per-project photo galleries",
         "Next.js 16 (App Router), React 19, strict TypeScript, Supabase (PostgreSQL, Auth, Storage), Tailwind v4 and React Hook Form + Zod, deployed on Vercel",
         "Security: Row Level Security on every table, server-side Zod validation on every endpoint, private photos with signed URLs and CSP/HSTS headers",
@@ -190,6 +199,7 @@ export const en: PortfolioData = {
         "Audio player with sequential autoplay, mp3/wav support and active track highlighting",
         "Express REST API with MongoDB/Mongoose models, indexes and validations; Backblaze B2 uploads with automatic retry and batch support",
         "Rate limiting, Helmet security headers and CORS whitelist; Docker container deployed on Render, frontend on Vercel",
+        "Agentic repo setup: CLAUDE.md, skills and MCPs for development with Claude Code and opencode",
       ],
     },
   ],

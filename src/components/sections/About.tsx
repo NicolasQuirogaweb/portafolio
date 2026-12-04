@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import { usePortfolio } from "@/i18n/provider";
-import { Code2, Database, Wrench } from "lucide-react";
+import { Bot, Code2, Database, Wrench } from "lucide-react";
 
 const iconMap: Record<string, React.ReactNode> = {
   react: <Code2 size={14} />,
@@ -20,6 +20,7 @@ const iconMap: Record<string, React.ReactNode> = {
   git: <Wrench size={14} />,
   bitbucket: <Wrench size={14} />,
   aws: <Wrench size={14} />,
+  ai: <Bot size={14} />,
 };
 
 const categoryIcons: Record<string, React.ReactNode> = {
@@ -27,6 +28,8 @@ const categoryIcons: Record<string, React.ReactNode> = {
   Backend: <Database size={16} />,
   Tools: <Wrench size={16} />,
   Herramientas: <Wrench size={16} />,
+  "Desarrollo agéntico": <Bot size={16} />,
+  "Agentic development": <Bot size={16} />,
 };
 
 export default function About() {
