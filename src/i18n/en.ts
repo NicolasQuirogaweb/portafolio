@@ -90,8 +90,8 @@ export const en: PortfolioData = {
     {
       title: "Riderlab",
       description:
-        "Riderlab is a web app that makes technical riders and stage plots fast and simple to build, without the clutter and ads of existing tools, for sound engineers and live production teams. I co-founded it and work on the frontend in a two-person team. It is a 2D editor with inputs, outputs, power and structure layers, automatic channel numbering, presets and an input/output table. I wrote the canvas engine of the first version (selection, multi-drag, grid snapping, undo/redo, clipboard) and its PDF rider export, and in the current React + TypeScript version the editor's domain core and most of its tests. The MVP goes to production between November 2026 and January 2027, while the final UI is being designed with graphic artists.",
-      tags: ["React", "TypeScript", "Konva", "Vite", "Vitest"],
+        "RiderLab is a web editor where bands, DJs and sound engineers build their technical rider: the stage plot, the input list and the monitor mixes, with the technical table generated automatically and exported to PDF, Word, PNG and Markdown. I co-founded it in a two-person team: I own the frontend, product and design, and in the last stretch I also implemented backend endpoints in NestJS. Konva canvas with real-scale elements in meters, automatic non-overlapping placement, presets that follow industry conventions (microphones, bass signal pickup, DJ gear with automatic connectors), version history, a revocable read-only public link, a real mobile-first editor installable as a PWA, and offline mode. Built with an agentic workflow in Claude Code: parallel agents, project-specific skills, in-browser verification with the Chrome DevTools MCP and reviewed stacked PRs. Working MVP in a test environment; production is the next step.",
+      tags: ["React", "TypeScript", "Konva", "NestJS", "PostgreSQL", "PWA", "Vitest", "Claude Code"],
       category: "Frontend",
       images: ["/images/projects/riderlab-1.webp", "/images/projects/riderlab-2.webp", "/images/projects/riderlab-3.webp"],
       github: null,
@@ -122,6 +122,17 @@ export const en: PortfolioData = {
       live: "https://url-shortener-04gp.onrender.com/api/docs",
       featured: false,
     },
+    {
+      title: "LLM Classifier",
+      description:
+        "Classifies messages from students of an online English school (complaint, question, cancellation or other) with an LLM API: Gemini or Claude behind one function, structured JSON output with a JSON Schema and every answer validated with Zod. The prompt works as a spec for edge cases, and a 12-message eval set in four languages measures accuracy. Handles real API failures: a timeout that aborts the request, SDK retries turned off to surface the real error, and API errors kept separate from model mistakes. Result: 9 of 9 answered cases correct.",
+      tags: ["TypeScript", "Gemini API", "Claude API", "Zod", "LLM evals"],
+      category: "Backend",
+      images: [],
+      github: "https://github.com/NicolasQuirogaweb/llm-classifier",
+      live: null,
+      featured: false,
+    },
   ],
   experience: [
     {
@@ -138,17 +149,6 @@ export const en: PortfolioData = {
       ],
     },
     {
-      company: "Sicilia · music producer (client)",
-      role: "Full Stack Developer · Freelance",
-      date: "Sep 2026 — Present",
-      bullets: [
-        "Beat store and professional site: Spotify-embedded productions, a catalog with licenses (Basic, Premium, Exclusive) and Mercado Pago Checkout Pro purchases",
-        "Architecture with Next.js 16, embedded Payload CMS 3, PostgreSQL and Cloudflare R2; global audio player with Zustand and Howler.js",
-        "7-phase delivery plan; setup phase completed with role-based users, media storage on R2 and GitHub Actions CI (lint, typecheck, build)",
-        "Architecture decision log, e.g. moving to Next.js 16 because the only Payload-compatible Next.js 15 release had a critical vulnerability",
-      ],
-    },
-    {
       company: "Las Chinas VM · event design (client)",
       role: "Frontend Developer · Freelance",
       date: "Aug 2026",
@@ -162,17 +162,17 @@ export const en: PortfolioData = {
     },
     {
       company: "Riderlab · co-founded project",
-      role: "Co-founder · Frontend Developer",
+      role: "Co-founder · Frontend, product and design",
       date: "2025 — Present",
       bullets: [
-        "Web app that makes stage plots and technical riders fast to build, without the clutter and ads of existing tools; MVP launch planned between November 2026 and January 2027, with the final UI being designed alongside graphic artists",
-        "Two-person team: my co-founder leads architecture and the NestJS + PostgreSQL back end; I work on the frontend",
-        "Main author of the first editor (Next.js, React, Konva): selection and multi-drag, resize/rotate, grid snapping, undo/redo history, copy/paste/duplicate with keyboard shortcuts and inline text editing",
-        "Tree-panel multi-select synced with the canvas through React Context, with tool tabs that switch automatically with the selection",
-        "Rider export with jsPDF: PNG/PDF of the stage plus a multi-page technical rider with auto-generated input/output tables",
-        "Canvas performance pass: replaced ~40k Konva shapes with a canvas pattern, moved drag positions from state to refs and memoized contexts",
-        "Current React + TypeScript + Vite version: implemented the editor's typed domain core (content reducer, schema migration, undo/redo, channel numbering), input presets and the input/output table",
-        "Wrote 28 of the project's 39 test files (about 226 Vitest cases)",
+        "Web editor for technical riders and stage plots for bands, DJs and sound engineers; working MVP in a test environment, with production as the next step",
+        "Two-person team: my partner leads the backend (NestJS, TypeORM, PostgreSQL) and I own the frontend, product and design; in the last stretch I implemented backend endpoints he delegated to me",
+        "Editor in React 19, TypeScript, Tailwind v4 and Konva: zoom, grid, multi-select, undo/redo, rotation, real-scale elements in meters and automatic non-overlapping placement, even on a rotated stage",
+        "Input list that follows industry conventions: microphone presets, bass signal pickup (DI, mic or both) and real DJ gear whose connector fills in automatically",
+        "Export to PDF, Word, PNG and Markdown, version history, autosave, revocable public link, templates, first-run tutorial and automatic migration of the stage plot format via schemaVersion",
+        "Real mobile first (full editor on the phone, installable PWA), offline mode with save retries, AA accessibility and code-splitting so the landing page never downloads the editor",
+        "Agentic development with Claude Code: parallel agents, project-specific skills (PR checklists, migrations, docs), in-browser verification with the Chrome DevTools MCP and a documentation hub with specs and API contracts",
+        "Quality: stacked branches with reviewed PRs, pre-push hooks with npm audit, a mock server to build the frontend without the backend, and about 2,360 automated tests on the frontend (Vitest and Testing Library)",
       ],
     },
     {
